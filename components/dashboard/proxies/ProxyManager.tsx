@@ -420,6 +420,7 @@ export function ProxyManager({ pools, proxies, providers, mediaProviders, keys }
  className="btn btn-ghost btn-sm"
  onClick={() => removePool(pool)}
  disabled={busyId === pool.id}
+ aria-label={`Delete pool ${pool.name}`}
  >
  <Icon name="trash-2" size={13} />
  </button>

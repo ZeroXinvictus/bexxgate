@@ -98,7 +98,7 @@ export default async function LoginPage({
               </span>
             </div>
             <div className="p-4">
-              <RouteTrace />
+              <RouteTrace variant="login" />
             </div>
             <dl className="grid gap-px border-t border-line-subtle bg-line-subtle sm:grid-cols-2">
               {controls.map((item) => (

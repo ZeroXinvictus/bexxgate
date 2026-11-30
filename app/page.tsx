@@ -105,13 +105,13 @@ export default function LandingPage() {
               opacity: 0.5,
             }}
           />
-          <div className="shell-container relative grid gap-10 py-12 md:py-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-center lg:gap-12 lg:py-10">
+          <div className="shell-container relative grid gap-8 py-8 sm:gap-10 sm:py-12 md:py-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-center lg:gap-12 lg:py-10">
             <div data-aos="fade-up">
               <p className="mb-5 inline-flex items-center gap-2 rounded-sm border border-line-subtle bg-surface-card px-2.5 py-1 text-[11.5px] font-medium text-ink-600 shadow-e1">
                 <span className="status-dot" style={{ background: "var(--success-500)" }} />
                 Self-hosted. One process. One data folder.
               </p>
-              <h1 className="font-display text-4xl font-semibold leading-[1.04] tracking-tight text-ink-900 sm:text-5xl">
+              <h1 className="font-display text-[32px] font-semibold leading-[1.04] tracking-tight text-ink-900 sm:text-5xl">
                 One endpoint.
                 <br />
                 Every provider.
@@ -172,7 +172,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="path" className="border-b border-line-subtle py-12 md:py-16">
+        <section id="path" className="border-b border-line-subtle py-8 sm:py-12 md:py-16">
           <div className="shell-container grid gap-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-12">
             <div className="lg:sticky lg:top-20 lg:self-start" data-aos="fade-right">
               <h2 className="font-display text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">
@@ -219,7 +219,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="adapters" className="border-b border-line-subtle bg-surface-card py-12 md:py-16">
+        <section id="adapters" className="border-b border-line-subtle bg-surface-card py-8 sm:py-12 md:py-16">
           <div className="shell-container">
             <div className="flex flex-wrap items-end justify-between gap-4" data-aos="fade-up">
               <div>
@@ -271,7 +271,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="keys" className="border-b border-line-subtle py-12 md:py-16">
+        <section id="keys" className="border-b border-line-subtle py-8 sm:py-12 md:py-16">
           <div className="shell-container grid gap-8 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:gap-12">
             <div data-aos="fade-up">
               <h2 className="font-display text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">
@@ -321,7 +321,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="deploy" className="py-12 md:py-16">
+        <section id="deploy" className="py-8 sm:py-12 md:py-16">
           <div className="shell-container">
             <h2 className="font-display text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl" data-aos="fade-up">
               Three targets, tested in this order
