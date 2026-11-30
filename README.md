@@ -31,7 +31,7 @@ npm start
 ```
 
 The server binds `0.0.0.0:${PORT:-3000}`. Open `http://localhost:3000`,
-sign in with `admin` / `admin` (or your `ADMIN_USER` / `ADMIN_PASSWORD`),
+sign in with your `ADMIN_USER` / `ADMIN_PASSWORD` from `.env`,
 add a provider, create a combo, create a key, and call:
 
 ```sh

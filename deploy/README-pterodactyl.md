@@ -44,13 +44,13 @@ Save as `bexxgate-egg.json` and import under **Panels > Eggs > Create Egg**.
         "name": "ADMIN_USER",
         "description": "Admin username for the dashboard.",
         "input_type": "text",
-        "default_value": "admin"
+        "default_value": ""
       },
       {
         "name": "ADMIN_PASSWORD",
         "description": "Admin password for the dashboard.",
         "input_type": "text",
-        "default_value": "change-me"
+        "default_value": ""
       },
       {
         "name": "BEXX_ENCRYPTION_SECRET",

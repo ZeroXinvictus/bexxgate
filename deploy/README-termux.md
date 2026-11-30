@@ -57,4 +57,4 @@ curl http://127.0.0.1:8080/api/health
 ```
 
 Then open the dashboard at `http://127.0.0.1:8080/login` with the
-credentials from `.env` (defaults `admin` / `admin`).
+credentials you set in `.env` (`ADMIN_USER` / `ADMIN_PASSWORD`).
