@@ -106,7 +106,7 @@ export default function LandingPage() {
             }}
           />
           <div className="shell-container relative grid gap-8 py-8 sm:gap-10 sm:py-12 md:py-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-center lg:gap-12 lg:py-10">
-            <div data-aos="fade-up">
+            <div>
               <p className="mb-5 inline-flex items-center gap-2 rounded-sm border border-line-subtle bg-surface-card px-2.5 py-1 text-[11.5px] font-medium text-ink-600 shadow-e1">
                 <span className="status-dot" style={{ background: "var(--success-500)" }} />
                 Self-hosted. One process. One data folder.
@@ -153,7 +153,7 @@ export default function LandingPage() {
  </dl>
             </div>
 
-            <div data-aos="fade-up" data-aos-delay="80" className="min-w-0">
+            <div className="min-w-0">
               <figure className="card overflow-hidden p-4 shadow-e3 sm:p-6">
                 <div className="mb-3 flex items-center justify-between gap-3">
                   <p className="section-label">Request trace</p>
@@ -174,7 +174,7 @@ export default function LandingPage() {
 
         <section id="path" className="border-b border-line-subtle py-8 sm:py-12 md:py-16">
           <div className="shell-container grid gap-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-12">
-            <div className="lg:sticky lg:top-20 lg:self-start" data-aos="fade-right">
+            <div className="lg:sticky lg:top-20 lg:self-start">
               <h2 className="font-display text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">
                 What happens between
                 <br />
@@ -195,8 +195,6 @@ export default function LandingPage() {
                 <li
                   key={step.index}
                   className="relative grid gap-3 border-b border-line-subtle py-5 pl-6 last:border-b-0 sm:grid-cols-[52px_minmax(0,1fr)] sm:gap-5 sm:pl-8"
-                  data-aos="fade-up"
-                  data-aos-delay={i * 40}
                 >
                   <span
                     aria-hidden="true"
@@ -219,9 +217,9 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="adapters" className="border-b border-line-subtle bg-surface-card py-8 sm:py-12 md:py-16">
+        <section id="adapters" className="border-b border-line-subtle bg-surface-card py-6 sm:py-10 md:py-12">
           <div className="shell-container">
-            <div className="flex flex-wrap items-end justify-between gap-4" data-aos="fade-up">
+            <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
                 <h2 className="font-display text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">
                   Four adapters, one request shape
@@ -271,9 +269,9 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="keys" className="border-b border-line-subtle py-8 sm:py-12 md:py-16">
+        <section id="keys" className="border-b border-line-subtle py-10 sm:py-14 md:py-20">
           <div className="shell-container grid gap-8 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:gap-12">
-            <div data-aos="fade-up">
+            <div>
               <h2 className="font-display text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">
                 Client keys with limits that are enforced before the upstream call
               </h2>
@@ -293,7 +291,7 @@ export default function LandingPage() {
               </ul>
             </div>
 
-            <div className="min-w-0" data-aos="fade-up" data-aos-delay="60">
+            <div className="min-w-0">
               <div className="card overflow-hidden">
                 <div className="flex items-center justify-between border-b border-line-subtle bg-surface-inset px-4 py-2.5">
                   <span className="font-mono text-[11.5px] text-ink-600">call from any OpenAI client</span>
@@ -321,12 +319,12 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="deploy" className="py-8 sm:py-12 md:py-16">
+        <section id="deploy" className="py-6 sm:py-10 md:py-14">
           <div className="shell-container">
-            <h2 className="font-display text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl" data-aos="fade-up">
+            <h2 className="font-display text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">
               Three targets, tested in this order
             </h2>
-            <p className="mt-2 max-w-[64ch] text-[13.5px] leading-relaxed text-ink-600" data-aos="fade-up">
+            <p className="mt-2 max-w-[64ch] text-[13.5px] leading-relaxed text-ink-600">
               No native compilation at install time, so the same build runs on a phone, a VPS,
               and a game panel.
             </p>
@@ -338,8 +336,6 @@ export default function LandingPage() {
                   className={`grid gap-3 bg-surface-card p-4 sm:grid-cols-[140px_minmax(0,1fr)] sm:items-center sm:p-5 ${
                     i > 0 ? "border-t border-line-subtle" : ""
                   }`}
-                  data-aos="fade-up"
-                  data-aos-delay={i * 40}
                 >
                   <div>
                     <p className="font-display text-[15px] font-semibold text-ink-900">{d.name}</p>
@@ -359,7 +355,7 @@ export default function LandingPage() {
               ))}
             </div>
 
-            <div className="mt-6 flex flex-wrap items-center gap-3" data-aos="fade-up">
+            <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link href="/login" className="btn btn-secondary">
                 Sign in to add a provider
                 <Icon name="arrow-right" size={14} />

@@ -11,7 +11,7 @@ const nav = [
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-nav border-b border-line-subtle bg-surface-page/90 backdrop-blur-sm">
+    <header className="sticky top-0 z-nav border-b border-line-subtle bg-surface-page">
       <div className="shell-container flex h-14 items-center justify-between gap-4">
         <Link href="/" className="inline-flex min-h-[44px] items-center gap-2.5 rounded-sm" aria-label="BexxGate home">
           <span className="relative grid h-8 w-9 place-items-center rounded-sm border border-line-subtle bg-surface-card shadow-e1">

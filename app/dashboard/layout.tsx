@@ -80,7 +80,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
         </div>
       </aside>
 
-      <header className="sticky top-0 z-nav flex h-[58px] items-center gap-2 border-b border-line-subtle bg-surface-page/95 px-3 backdrop-blur-sm md:px-5 lg:col-start-2">
+      <header className="sticky top-0 z-nav flex h-[58px] items-center gap-2 border-b border-line-subtle bg-surface-page px-3 md:px-5 lg:col-start-2">
         <MobileNav cooling={cooling} enabledProviders={enabledProviders} />
         <div className="flex min-w-0 items-center gap-2">
           <Icon name="panel-left" size={15} className="hidden text-ink-400 lg:block" />
