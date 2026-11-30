@@ -1,0 +1,41 @@
+{
+  "name": "bexxgate",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p ${PORT:-${SERVER_PORT:-3000}}",
+    "build": "node scripts/i18n-check.mjs && next build",
+    "start": "next start -H 0.0.0.0 -p ${PORT:-${SERVER_PORT:-3000}}",
+    "lint": "next lint",
+    "i18n:check": "node scripts/i18n-check.mjs",
+    "verify": "node scripts/verify.mjs",
+    "mock": "node scripts/mock-provider.mjs",
+    "seed:demo": "node scripts/seed-demo.mjs",
+    "clear:demo": "node scripts/clear-demo.mjs",
+    "icons": "node scripts/build-icons.mjs",
+    "reset-password": "node scripts/reset-password.mjs",
+    "backup": "node scripts/backup.mjs"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.161",
+    "aos": "^2.3.4",
+    "jose": "^5.9.6",
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@types/aos": "^3.0.7",
+    "@types/node": "^26.6.11",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.5",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.35",
+    "playwright": "^1.65.1",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.3"
+  }
+}
